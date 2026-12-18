@@ -1,20 +1,21 @@
 ---
-title: Hello World
-description: Welcome to Hugo Theme Stack
+title: Balance-Assistive Support Exoskeleton (BASE)
+description: Live Progress for the BASE Project, Designed for EECS159 2026-2027
 slug: hello-world
-date: 2022-03-06 00:00:00+0000
+date: 2026-11-15 00:00:00+0000
 image: cover.jpg
 categories:
-    - Example Category
+    - Introduction
 tags:
-    - Example Tag
+    - Introduction
+    - November
 weight: 1       # You can add weight to some posts to override the default sorting (date descending)
 ---
 
-Welcome to Hugo theme Stack. This is your first post. Edit or delete it, then start writing!
+BASE is a custom built and designed exoskeleton for the leg that electronically assists elderly users during the sit-to-stand (STS) transition phase. The project chooses an economically friendlier approach than many pre-existing designs on the market. The goal is to provide mechanical and electrical assistance up to 20N of torque to alleviate pain during STS.
 
-For more information about this theme, check the documentation: https://stack.jimmycai.com/
+Advisors: Dr. Hung Cao, Mobina Malekifar
 
-Want a site like this? Check out [hugo-theme-stack-stater](https://github.com/CaiJimmy/hugo-theme-stack-starter)
+Team: Megan Uyehara, Amanda McKay, Milk Sun, Allison Chen
 
 > Photo by [Pawel Czerwinski](https://unsplash.com/@pawel_czerwinski) on [Unsplash](https://unsplash.com/)

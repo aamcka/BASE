@@ -1,5 +1,5 @@
-# Change baseurl before deploy
-baseurl = "https://starter.stack.cai.im/"
+# GitHub Pages project sites include the repository name in the URL path.
+baseurl = "https://aamcka.github.io/BASE_test1/"
 locale  = "en-us"
 title   = "Hugo Theme Stack Starter"
 
