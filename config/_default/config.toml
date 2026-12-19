@@ -1,7 +1,7 @@
 # GitHub Pages project sites include the repository name in the URL path.
-baseurl = "https://aamcka.github.io/BASE_test1/"
+baseurl = "https://aamcka.github.io/BASE/"
 locale  = "en-us"
-title   = "Hugo Theme Stack Starter"
+title   = "BASE Progress Blog"
 
 # Theme i18n support
 # See all available values at https://github.com/CaiJimmy/hugo-theme-stack/tree/master/i18n
