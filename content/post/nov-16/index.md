@@ -3,7 +3,7 @@ title: November 16, 2026
 description: Initialize testing phase.
 slug: nov-16
 date: 2026-11-16 00:00:00+0000
-image: icon.jpg # CHANGE OUT EVENTUALLY
+image: bg.jpg 
 categories:
     - Testing
     - Debugging
@@ -39,3 +39,5 @@ Connections are too loose, I2C can't read addresses.
 - Do NOT plug in laptop charger while testing the muscle sensor.
 - Before applying EMG pads to skin, wipe area with alcohol wipes.
 - All components fit in the initial housing design except rocker switch.
+
+> Photo by [Rauf Allahverdiyev](https://www.pexels.com/@rauf-allahverdiyev-561368/) on [Pexels](https://www.pexels.com/)
